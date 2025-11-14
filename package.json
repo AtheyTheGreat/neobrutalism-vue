@@ -1,0 +1,45 @@
+{
+  "name": "neobrutalism-vue",
+  "version": "1.0.0",
+  "description": "A neobrutalism design system for Vue.js",
+  "main": "dist/neobrutalism-vue.js",
+  "module": "dist/neobrutalism-vue.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/neobrutalism-vue.es.js",
+      "require": "./dist/neobrutalism-vue.js"
+    }
+  },
+  "files": [
+    "dist",
+    "components",
+    "styles",
+    "index.ts"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vue",
+    "neobrutalism",
+    "ui",
+    "components",
+    "design-system"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/neobrutalism-vue.git"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.0.0",
+    "vite": "^4.0.0",
+    "typescript": "^4.9.0"
+  }
+}

@@ -1,0 +1,1410 @@
+/* Base Neobrutalism Styles */
+.neobrutalism-base {
+  /* Common neobrutalism properties */
+  border-width: 3px;
+  border-style: solid;
+  box-shadow: 4px 4px 0px 0px currentColor;
+  transition: all 0.1s ease;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* Neobrutalism Button Styles */
+.neobrutalism-button {
+  @apply neobrutalism-base;
+  border-radius: 0;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+  position: relative;
+  outline: none;
+  overflow: visible;
+}
+
+.neobrutalism-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px currentColor;
+}
+
+.neobrutalism-button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px currentColor;
+}
+
+.neobrutalism-button:disabled {
+  opacity: 0.6;
+  transform: none;
+  box-shadow: 4px 4px 0px 0px currentColor;
+  cursor: not-allowed;
+}
+
+/* Variant styles */
+.neobrutalism-button-primary {
+  @apply bg-red-600 border-red-600 text-white;
+}
+
+.neobrutalism-button-secondary {
+  @apply bg-blue-600 border-blue-600 text-white;
+}
+
+.neobrutalism-button-success {
+  @apply bg-green-600 border-green-600 text-white;
+}
+
+.neobrutalism-button-warning {
+  @apply bg-yellow-500 border-yellow-500 text-black;
+}
+
+.neobrutalism-button-danger {
+  @apply bg-red-700 border-red-700 text-white;
+}
+
+.neobrutalism-button-outline {
+  @apply bg-transparent text-current border-current;
+}
+
+/* Size styles */
+.neobrutalism-button-sm {
+  @apply py-1.5 px-3 text-xs;
+}
+
+.neobrutalism-button-lg {
+  @apply py-3 px-6 text-base;
+}
+
+/* Card Styles */
+.neobrutalism-card {
+  @apply neobrutalism-base;
+  border-radius: 0;
+  padding: 1.5rem;
+  background-color: white;
+  position: relative;
+}
+
+/* Input Styles */
+.neobrutalism-input {
+  @apply neobrutalism-base;
+  border-radius: 0;
+  padding: 0.75rem;
+  outline: none;
+  background-color: white;
+}
+
+.neobrutalism-input:focus {
+  box-shadow: 0px 0px 0px 2px currentColor;
+}
+
+/* Alert Styles */
+.neobrutalism-alert {
+  @apply neobrutalism-base;
+  border-radius: 0;
+  padding: 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.neobrutalism-alert-info {
+  @apply border-blue-500 text-blue-700;
+}
+
+.neobrutalism-alert-success {
+  @apply border-green-500 text-green-700;
+}
+
+.neobrutalism-alert-warning {
+  @apply border-yellow-500 text-yellow-700;
+}
+
+.neobrutalism-alert-error {
+  @apply border-red-500 text-red-700;
+}
+
+/* Accordion Styles */
+.neobrutalism-accordion {
+  background-color: white;
+}
+
+.neobrutalism-accordion-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.neobrutalism-accordion-content {
+  background-color: white;
+}
+
+/* Alert Dialog Styles */
+.neobrutalism-alert-dialog {
+  @apply neobrutalism-base;
+  max-width: 500px;
+  width: 100%;
+}
+
+.neobrutalism-alert-dialog-content {
+  @apply neobrutalism-base;
+  border-radius: 0;
+  background-color: white;
+  position: relative;
+}
+
+.neobrutalism-alert-dialog-header {
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-alert-dialog-footer {
+  border-top: 3px solid currentColor;
+}
+
+.neobrutalism-alert-dialog-overlay {
+  @apply neobrutalism-base;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: -1;
+}
+
+/* Breadcrumb Styles */
+.neobrutalism-breadcrumb {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.5rem;
+}
+
+.neobrutalism-breadcrumb-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.neobrutalism-breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.neobrutalism-breadcrumb-link {
+  text-decoration: none;
+  color: currentColor;
+  padding: 0.25rem 0.5rem;
+  border: 2px solid transparent;
+}
+
+.neobrutalism-breadcrumb-link:hover {
+  border: 2px solid currentColor;
+  text-decoration: underline;
+}
+
+.neobrutalism-breadcrumb-current {
+  padding: 0.25rem 0.5rem;
+  font-weight: bold;
+  color: currentColor;
+  border: 2px solid currentColor;
+}
+
+/* Carousel Styles */
+.neobrutalism-carousel {
+  @apply neobrutalism-base;
+  background-color: white;
+  position: relative;
+}
+
+.neobrutalism-carousel-container {
+  display: flex;
+  width: 100%;
+}
+
+.neobrutalism-carousel-item {
+  flex: 0 0 100%;
+  min-width: 100%;
+}
+
+.neobrutalism-carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.neobrutalism-carousel-indicator {
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.neobrutalism-carousel-indicator.active {
+  background-color: currentColor;
+}
+
+.neobrutalism-carousel-prev,
+.neobrutalism-carousel-next {
+  padding: 0.25rem 0.75rem;
+}
+
+/* Chart Styles */
+.neobrutalism-chart {
+  @apply neobrutalism-base;
+  background-color: white;
+}
+
+/* Collapsible Styles */
+.neobrutalism-collapsible-trigger {
+  background-color: white;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.neobrutalism-collapsible-content {
+  background-color: white;
+}
+
+/* Combobox Styles */
+.neobrutalism-combobox {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.neobrutalism-combobox-trigger {
+  @apply neobrutalism-base;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+}
+
+.neobrutalism-combobox-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  max-height: 15rem;
+  overflow-y: auto;
+  z-index: 50;
+}
+
+.neobrutalism-combobox-option {
+  padding: 0.75rem;
+  cursor: pointer;
+  border-bottom: 1px solid currentColor;
+}
+
+.neobrutalism-combobox-option:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-combobox-option:hover {
+  background-color: #f3f4f6;
+}
+
+.neobrutalism-combobox-option.active {
+  background-color: currentColor;
+  color: white;
+}
+
+/* Command Styles */
+.neobrutalism-command {
+  @apply neobrutalism-base;
+}
+
+.neobrutalism-command-content {
+  @apply neobrutalism-base;
+  box-shadow: 6px 6px 0px 0px currentColor;
+}
+
+.neobrutalism-command-overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.neobrutalism-command-input {
+  @apply neobrutalism-base;
+  background-color: white;
+  width: 100%;
+}
+
+.neobrutalism-command-item {
+  @apply neobrutalism-base;
+  background-color: white;
+  border-bottom: 1px solid currentColor;
+}
+
+.neobrutalism-command-item:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-command-item:hover {
+  background-color: #f3f4f6;
+}
+
+/* Context Menu Styles */
+.neobrutalism-context-menu-content {
+  @apply neobrutalism-base;
+  box-shadow: 6px 6px 0px 0px currentColor;
+  background-color: white;
+}
+
+.neobrutalism-context-menu-item {
+  @apply neobrutalism-base;
+  background-color: white;
+  border-bottom: 1px solid currentColor;
+  padding: 0.75rem;
+}
+
+.neobrutalism-context-menu-item:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-context-menu-item:hover {
+  background-color: #f3f4f6;
+}
+
+/* Date Picker Styles */
+.neobrutalism-date-picker {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.neobrutalism-date-picker-input {
+  @apply neobrutalism-base;
+  background-color: white;
+  cursor: pointer;
+}
+
+.neobrutalism-date-picker-calendar {
+  @apply neobrutalism-base;
+  background-color: white;
+  box-shadow: 6px 6px 0px 0px currentColor;
+  z-index: 50;
+}
+
+.neobrutalism-date-picker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.neobrutalism-date-picker-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.neobrutalism-date-picker-day {
+  text-align: center;
+  padding: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.neobrutalism-date-picker-day:hover {
+  background-color: #f3f4f6;
+}
+
+/* Data Table Styles */
+.neobrutalism-data-table {
+  @apply neobrutalism-base;
+  background-color: white;
+  overflow-x: auto;
+}
+
+.neobrutalism-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.neobrutalism-table-header {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: bold;
+}
+
+.neobrutalism-table-cell {
+  @apply neobrutalism-base;
+  padding: 0.75rem;
+  background-color: white;
+}
+
+.neobrutalism-table-row:nth-child(even) {
+  background-color: #f3f4f6;
+}
+
+/* Drawer Styles */
+.neobrutalism-drawer {
+  @apply neobrutalism-base;
+}
+
+.neobrutalism-drawer-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  z-index: 50;
+  transition: transform 0.3s ease-in-out;
+  width: 300px;
+}
+
+.neobrutalism-drawer-content.left {
+  transform: translateX(-100%);
+}
+
+.neobrutalism-drawer-content.left.open {
+  transform: translateX(0);
+}
+
+.neobrutalism-drawer-content.right {
+  transform: translateX(100%);
+}
+
+.neobrutalism-drawer-content.right.open {
+  transform: translateX(0);
+}
+
+.neobrutalism-drawer-content.top {
+  transform: translateY(-100%);
+}
+
+.neobrutalism-drawer-content.top.open {
+  transform: translateY(0);
+}
+
+.neobrutalism-drawer-content.bottom {
+  transform: translateY(100%);
+}
+
+.neobrutalism-drawer-content.bottom.open {
+  transform: translateY(0);
+}
+
+.neobrutalism-drawer-overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.neobrutalism-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-drawer-footer {
+  border-top: 3px solid currentColor;
+}
+
+/* Form Styles */
+.neobrutalism-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.neobrutalism-form-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.neobrutalism-form-label {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.neobrutalism-form-control {
+  margin-top: 0.5rem;
+}
+
+.neobrutalism-form-description {
+  color: #666;
+}
+
+.neobrutalism-form-message {
+  color: #dc2626;
+}
+
+/* Hover Card Styles */
+.neobrutalism-hover-card {
+  display: inline-block;
+  position: relative;
+}
+
+.neobrutalism-hover-card-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 1rem;
+  z-index: 50;
+  box-shadow: 6px 6px 0px 0px currentColor;
+}
+
+/* Image Card Styles */
+.neobrutalism-image-card {
+  @apply neobrutalism-base;
+  background-color: white;
+  overflow: hidden;
+}
+
+.neobrutalism-image-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.neobrutalism-image-card-caption {
+  @apply neobrutalism-base;
+  background-color: white;
+  border-top: 3px solid currentColor;
+  padding: 0.75rem;
+}
+
+/* Input OTP Styles */
+.neobrutalism-input-otp {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.neobrutalism-input-otp-slot {
+  @apply neobrutalism-base;
+  background-color: white;
+  width: 3rem;
+  height: 3.5rem;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  outline: none;
+}
+
+.neobrutalism-input-otp-slot:focus {
+  box-shadow: 0px 0px 0px 2px currentColor;
+}
+
+/* Label Styles */
+.neobrutalism-label {
+  @apply neobrutalism-base;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.25rem 0.5rem;
+  display: inline-block;
+}
+
+/* Marquee Styles */
+.neobrutalism-marquee {
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.neobrutalism-marquee-content {
+  display: inline-block;
+}
+
+@keyframes marquee-left {
+  from { transform: translateX(0%); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0%); }
+}
+
+@keyframes marquee-up {
+  from { transform: translateY(0%); }
+  to { transform: translateY(-50%); }
+}
+
+@keyframes marquee-down {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0%); }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 20s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 20s linear infinite;
+}
+
+.animate-marquee-up {
+  animation: marquee-up 20s linear infinite;
+}
+
+.animate-marquee-down {
+  animation: marquee-down 20s linear infinite;
+}
+
+.hover\:pause:hover {
+  animation-play-state: paused;
+}
+
+.animate-duration-\[40s\] {
+  animation-duration: 40s;
+}
+
+.animate-duration-\[20s\] {
+  animation-duration: 20s;
+}
+
+.animate-duration-\[10s\] {
+  animation-duration: 10s;
+}
+
+/* Menubar Styles */
+.neobrutalism-menubar {
+  @apply neobrutalism-base;
+  background-color: white;
+  display: inline-block;
+}
+
+.neobrutalism-menubar-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.neobrutalism-menubar-item {
+  display: inline-block;
+  border-right: 3px solid currentColor;
+}
+
+.neobrutalism-menubar-item:last-child {
+  border-right: none;
+}
+
+.neobrutalism-menubar-link,
+.neobrutalism-menubar-button {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+
+.neobrutalism-menubar-button:hover,
+.neobrutalism-menubar-link:hover {
+  background-color: #f3f4f6;
+}
+
+/* Navigation Menu Styles */
+.neobrutalism-navigation-menu {
+  @apply neobrutalism-base;
+  background-color: white;
+  display: inline-block;
+}
+
+.neobrutalism-navigation-menu-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.neobrutalism-navigation-menu-list.vertical {
+  flex-direction: column;
+}
+
+.neobrutalism-navigation-menu-item {
+  display: inline-block;
+  border-right: 3px solid currentColor;
+}
+
+.neobrutalism-navigation-menu-item:last-child {
+  border-right: none;
+}
+
+.neobrutalism-navigation-menu-list.vertical .neobrutalism-navigation-menu-item {
+  border-right: none;
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-navigation-menu-list.vertical .neobrutalism-navigation-menu-item:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-navigation-menu-link,
+.neobrutalism-navigation-menu-button {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+
+.neobrutalism-navigation-menu-button:hover,
+.neobrutalism-navigation-menu-link:hover {
+  background-color: #f3f4f6;
+}
+
+.neobrutalism-navigation-menu-link.active,
+.neobrutalism-navigation-menu-button.active {
+  background-color: currentColor;
+  color: white;
+}
+
+/* Popover Styles */
+.neobrutalism-popover {
+  display: inline-block;
+  position: relative;
+}
+
+.neobrutalism-popover-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 1rem;
+  z-index: 50;
+  box-shadow: 6px 6px 0px 0px currentColor;
+}
+
+.neobrutalism-popover-arrow {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  background-color: white;
+  border: 3px solid currentColor;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+/* Resizable Styles */
+.neobrutalism-resizable {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.neobrutalism-resizable.horizontal {
+  flex-direction: row;
+}
+
+.neobrutalism-resizable.vertical {
+  flex-direction: column;
+}
+
+.neobrutalism-resizable-panel {
+  position: relative;
+  overflow: auto;
+}
+
+.neobrutalism-resizable-trigger {
+  @apply neobrutalism-base;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.neobrutalism-resizable-trigger:hover {
+  background-color: #f3f4f6;
+}
+
+/* Scroll Area Styles */
+.neobrutalism-scroll-area {
+  @apply neobrutalism-base;
+  background-color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.neobrutalism-scroll-area-viewport {
+  @apply neobrutalism-base;
+  background-color: white;
+  overflow: auto;
+  height: 100%;
+}
+
+.neobrutalism-scroll-area-scrollbar {
+  @apply neobrutalism-base;
+  position: absolute;
+  border: none;
+  background-color: transparent;
+}
+
+.neobrutalism-scroll-area-scrollbar.vertical {
+  top: 0;
+  right: 0;
+  width: 0.5rem;
+  height: 100%;
+}
+
+.neobrutalism-scroll-area-scrollbar.horizontal {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.5rem;
+}
+
+.neobrutalism-scroll-area-thumb {
+  @apply neobrutalism-base;
+  background-color: currentColor;
+  border-radius: 9999px;
+  position: relative;
+  width: 100%;
+  min-height: 1rem;
+  min-width: 1rem;
+}
+
+/* Sheet Styles */
+.neobrutalism-sheet {
+  @apply neobrutalism-base;
+}
+
+.neobrutalism-sheet-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  z-index: 50;
+  width: 300px;
+  max-width: 90vw;
+  max-height: 100vh;
+}
+
+.neobrutalism-sheet-content.left {
+  left: 0;
+  top: 0;
+  height: 100%;
+  transform: translateX(-100%);
+}
+
+.neobrutalism-sheet-content.left.open {
+  transform: translateX(0);
+}
+
+.neobrutalism-sheet-content.right {
+  right: 0;
+  top: 0;
+  height: 100%;
+  transform: translateX(100%);
+}
+
+.neobrutalism-sheet-content.right.open {
+  transform: translateX(0);
+}
+
+.neobrutalism-sheet-content.top {
+  top: 0;
+  left: 0;
+  width: 100%;
+  transform: translateY(-100%);
+}
+
+.neobrutalism-sheet-content.top.open {
+  transform: translateY(0);
+}
+
+.neobrutalism-sheet-content.bottom {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transform: translateY(100%);
+}
+
+.neobrutalism-sheet-content.bottom.open {
+  transform: translateY(0);
+}
+
+.neobrutalism-sheet-overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.neobrutalism-sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-sheet-footer {
+  border-top: 3px solid currentColor;
+}
+
+/* Sidebar Styles */
+.neobrutalism-sidebar {
+  position: relative;
+}
+
+.neobrutalism-sidebar-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  z-index: 40;
+  transition: all 0.3s ease;
+}
+
+.neobrutalism-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-sidebar-body {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.neobrutalism-sidebar-footer {
+  border-top: 3px solid currentColor;
+}
+
+/* Calendar Styles */
+.neobrutalism-calendar {
+  @apply neobrutalism-base;
+  background-color: white;
+}
+
+.neobrutalism-calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid currentColor;
+  padding: 1rem;
+}
+
+.neobrutalism-calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 3px solid currentColor;
+  padding: 0.5rem;
+}
+
+.neobrutalism-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 0.5rem;
+}
+
+.neobrutalism-calendar-day {
+  text-align: center;
+  padding: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.neobrutalism-calendar-day:hover {
+  background-color: #f3f4f6;
+}
+
+/* Dialog Styles */
+.neobrutalism-dialog {
+  @apply neobrutalism-base;
+}
+
+.neobrutalism-dialog-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  position: relative;
+  z-index: 50;
+  max-width: 500px;
+  width: 100%;
+}
+
+.neobrutalism-dialog-overlay {
+  @apply neobrutalism-base;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: -1;
+}
+
+.neobrutalism-dialog-header {
+  position: relative;
+  border-bottom: 3px solid currentColor;
+  padding: 1rem;
+}
+
+.neobrutalism-dialog-body {
+  padding: 1rem;
+}
+
+.neobrutalism-dialog-footer {
+  border-top: 3px solid currentColor;
+  padding: 1rem;
+}
+
+/* Dropdown Menu Styles */
+.neobrutalism-dropdown-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.neobrutalism-dropdown-menu-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  box-shadow: 6px 6px 0px 0px currentColor;
+  z-index: 50;
+  border-top: none;
+}
+
+.neobrutalism-dropdown-menu-item {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem;
+  cursor: pointer;
+  border-bottom: 1px solid currentColor;
+}
+
+.neobrutalism-dropdown-menu-item:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-dropdown-menu-item:hover {
+  background-color: #f3f4f6;
+}
+
+/* Progress Styles */
+.neobrutalism-progress {
+  @apply neobrutalism-base;
+  background-color: white;
+  overflow: hidden;
+  height: 1rem;
+}
+
+.neobrutalism-progress-indicator {
+  @apply neobrutalism-base;
+  background-color: currentColor;
+  height: 100%;
+}
+
+/* Radio Group Styles */
+.neobrutalism-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.neobrutalism-radio-item {
+  @apply neobrutalism-base;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.neobrutalism-radio-visual {
+  @apply neobrutalism-base;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.neobrutalism-radio-visual::after {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: white;
+}
+
+/* Select Styles */
+.neobrutalism-select {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.neobrutalism-select-trigger {
+  @apply neobrutalism-base;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+}
+
+.neobrutalism-select-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  z-index: 50;
+  border-top: none;
+}
+
+.neobrutalism-select-option {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem;
+  cursor: pointer;
+  border-bottom: 1px solid currentColor;
+}
+
+.neobrutalism-select-option:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-select-option:hover {
+  background-color: #f3f4f6;
+}
+
+/* Skeleton Styles */
+.neobrutalism-skeleton {
+  @apply neobrutalism-base;
+  background-color: #d1d5db;
+  border-color: #d1d5db;
+  color: transparent;
+  user-select: none;
+  pointer-events: none;
+}
+
+.neobrutalism-skeleton::selection {
+  background-color: transparent;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Slider Styles */
+.neobrutalism-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.neobrutalism-slider-input {
+  @apply neobrutalism-base;
+  height: 0.5rem;
+  background: currentColor;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.neobrutalism-slider-input::-webkit-slider-thumb {
+  @apply neobrutalism-base;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0;
+  background: currentColor;
+  cursor: pointer;
+}
+
+.neobrutalism-slider-input::-moz-range-thumb {
+  @apply neobrutalism-base;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0;
+  background: currentColor;
+  cursor: pointer;
+  border: none;
+}
+
+.neobrutalism-slider-value {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Sonner Styles */
+.neobrutalism-sonner {
+  @apply neobrutalism-base;
+  background-color: white;
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 50;
+  max-width: 24rem;
+}
+
+.neobrutalism-sonner-success {
+  border-color: #10b981;
+  color: #10b981;
+}
+
+.neobrutalism-sonner-error {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.neobrutalism-sonner-warning {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.neobrutalism-sonner-info {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.neobrutalism-sonner-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.neobrutalism-sonner-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.neobrutalism-sonner-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.neobrutalism-sonner-title {
+  font-weight: bold;
+}
+
+.neobrutalism-sonner-progress {
+  height: 0.25rem;
+  background-color: currentColor;
+  overflow: hidden;
+  margin-top: 0.75rem;
+}
+
+.neobrutalism-sonner-progress-bar {
+  height: 100%;
+  background-color: currentColor;
+}
+
+/* Table Styles */
+.neobrutalism-table-container {
+  @apply neobrutalism-base;
+  background-color: white;
+  overflow-x: auto;
+}
+
+.neobrutalism-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.neobrutalism-table-header {
+  @apply neobrutalism-base;
+  background-color: white;
+  border-bottom: 3px solid currentColor;
+}
+
+.neobrutalism-table-body {
+  @apply neobrutalism-base;
+  background-color: white;
+}
+
+.neobrutalism-table-row {
+  @apply neobrutalism-base;
+  background-color: white;
+  border-bottom: 1px solid currentColor;
+}
+
+.neobrutalism-table-row:last-child {
+  border-bottom: none;
+}
+
+.neobrutalism-table-cell {
+  @apply neobrutalism-base;
+  padding: 0.75rem;
+  background-color: white;
+  text-align: left;
+}
+
+.neobrutalism-table-caption {
+  @apply neobrutalism-base;
+  background-color: white;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+/* Textarea Styles */
+.neobrutalism-textarea {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.75rem;
+  outline: none;
+  resize: vertical;
+}
+
+.neobrutalism-textarea:focus {
+  box-shadow: 0px 0px 0px 2px currentColor;
+}
+
+/* Tooltip Styles */
+.neobrutalism-tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.neobrutalism-tooltip-content {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: bold;
+  white-space: nowrap;
+  z-index: 50;
+  box-shadow: 4px 4px 0px 0px currentColor;
+}
+
+.neobrutalism-tooltip-arrow {
+  position: absolute;
+  width: 0.75rem;
+  height: 0.75rem;
+  background-color: white;
+  border: 3px solid currentColor;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+/* Tabs Styles */
+.neobrutalism-tabs {
+  @apply neobrutalism-base;
+  background-color: white;
+}
+
+.neobrutalism-tabs-list {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 3px solid currentColor;
+  padding: 0.25rem;
+}
+
+.neobrutalism-tabs-list.vertical {
+  flex-direction: column;
+  border-bottom: none;
+  border-right: 3px solid currentColor;
+}
+
+.neobrutalism-tabs-trigger {
+  @apply neobrutalism-base;
+  background-color: white;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: 3px solid currentColor;
+}
+
+.neobrutalism-tabs-trigger.active,
+.neobrutalism-tabs-trigger:hover {
+  background-color: currentColor;
+  color: white;
+}
+
+.neobrutalism-tabs-content {
+  padding: 1rem 0;
+}
